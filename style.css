@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.parent {
+  border: 2px solid black;
+  height: 100vh;
+  width: 100vw;
+  background-image: url(https://media.istockphoto.com/id/488428896/photo/asphalt-highways-and-sun-set-scene.jpg?s=612x612&w=0&k=20&c=11hXr8dPN22onUtl0XdJ1l4j-SbQHxAFuC9yWr0aHts=);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flext;
+  /* align-items: center; */
+  align-content: end;
+  justify-content: center;
+  justify-items: center;
+  animation-name: road;
+  animation-duration: 2s;
+  animation-iteration-count: infinity;
+}
+
+
+.car {
+  /* border: 2px solid red; */
+  height: 300px;
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
+  align-items: center;
+  background-image: url(https://wallpapers.com/images/hd/maserati-rear-view-black-car-lfi8mj4o8sk1xwio.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  animation-name: move;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes move {
+    0%{
+        transform:translateY(0px) scale(2.5,2.5);
+    }
+    /* 50%{
+        transform: translate(0,-100px) scale(1,1);
+    } */
+    100%{
+        transform:translate(0,-200px) scale(0.2,0.2);
+    }
+}
+
